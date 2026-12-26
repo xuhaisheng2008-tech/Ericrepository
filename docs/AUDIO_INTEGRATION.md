@@ -1,31 +1,5 @@
-# 音乐播放器集成说明
+# 音乐说明
 
-## 已提交组件
+本版本包含浏览器实时合成的原创草原氛围声景，不依赖外部 MP3 文件。通过 Web Audio 合成低频持续音、泛音层、弓弦质感和缓慢战鼓脉冲。用户点击播放后启动，支持暂停、静音和音量调节。
 
-`src/components/MongolAudioPlayer.tsx` 提供循环播放、播放/暂停、静音和音量调节。组件遵守浏览器自动播放限制：必须由用户点击启动。
-
-## 接入现有地图
-
-在 `src/App.tsx` 增加：
-
-```tsx
-import { MongolAudioPlayer } from './components/MongolAudioPlayer';
-```
-
-然后在主容器的 header 下方、地图主体上方插入：
-
-```tsx
-<MongolAudioPlayer />
-```
-
-## 音频资源
-
-把原创、已获授权的 90 秒音乐文件放到：
-
-`public/audio/under-the-eternal-blue-sky.mp3`
-
-当前仓库尚未包含音频文件，因此播放器会在文件缺失时显示提示，不会假装播放成功。
-
-## 重要部署说明
-
-此仓库属于独立工作副本。它不会更新原站 mongols.vibeoholic.com；原站使用上游仓库的镜像名称、域名和集群部署配置。
+这是合成音色的氛围配乐，不是蒙古呼麦歌手或马头琴演奏者的真实录音，也不应宣传为传统演奏录音。
